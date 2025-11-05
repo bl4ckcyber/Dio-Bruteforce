@@ -1,9 +1,3 @@
-# Arquivos gerados para o repositório `bruteforce-medusa-dio`
-
-Este documento contém o conteúdo pronto para colar nos arquivos do repositório: `README.md`, scripts em `/scripts` e wordlists em `/wordlists`.
-
----
-
 ## README.md
 
 ````markdown
